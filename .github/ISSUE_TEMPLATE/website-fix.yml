@@ -1,0 +1,69 @@
+name: Website fix
+description: Track a GoHighLevel website fix or owner-review item.
+title: "[Website Fix]: "
+labels: ["status: ready"]
+body:
+  - type: input
+    id: page-url
+    attributes:
+      label: Page URL
+      description: Live or draft page where the issue appears.
+      placeholder: https://phenomenalhrs.com
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      options:
+        - Critical
+        - Important
+        - Nice-to-have
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong?
+      description: Describe the current issue.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why does it matter?
+      description: Explain user, business, SEO, accessibility, or trust impact.
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: Suggested fix
+      description: Describe the proposed change.
+    validations:
+      required: true
+  - type: input
+    id: ghl-location
+    attributes:
+      label: Likely GoHighLevel location
+      placeholder: Page editor, SEO settings, header, footer, navigation, image settings
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: What must be true when this is complete?
+      value: |
+        - [ ] 
+        - [ ] 
+        - [ ] 
+    validations:
+      required: true
+  - type: dropdown
+    id: owner-approval
+    attributes:
+      label: Owner approval needed?
+      options:
+        - "Yes"
+        - "No"
+    validations:
+      required: true
